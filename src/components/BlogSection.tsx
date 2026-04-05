@@ -28,7 +28,7 @@ const BlogSection = () => {
     try {
       const query = `
           query Publication {
-            publication(host: "durgavaraprasad.hashnode.dev") {
+            publication(host: "ayusharyan.hashnode.dev") {
               posts(first: 3) {
                 edges {
                   node {
@@ -171,7 +171,7 @@ const BlogSection = () => {
 
         <div className="mt-4 flex justify-center md:justify-start">
           <a
-            href="https://durgavaraprasad.hashnode.dev/"
+            href="https://ayusharyan.hashnode.dev/"
             target="_blank"
             rel="noopener noreferrer"
             onClick={playClick}
